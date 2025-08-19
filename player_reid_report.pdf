@@ -1,0 +1,13 @@
+Player Re-Identification Assignment Report
+1.	Introduction
+This project implements a basic Player Re-Identification (Re-ID) system using YOLO for player detection and HSV color histograms for feature-based re-identification across video frames.
+2.	Approach & Methodology
+- Detection: YOLO model detects players in each frame. - Feature Extraction: Color histograms (HSV) are extracted from bounding boxes. - Matching: Bhattacharyya distance is used to compare histograms. - Tracking/Re-ID: If similarity is high, an existing ID is reused; otherwise, a new ID is assigned. - Output: Both a processed video with IDs and a JSONL file containing structured detection data.
+3.	Techniques Tried
+- Initially tested YOLO with simple detection only. - Added histogram-based feature extraction for Re-ID. - Implemented matching logic to maintain consistent IDs across frames.
+4.	Challenges
+- Similar jersey colors caused ID confusion. - Occlusion and fast motion sometimes broke tracking. Limited robustness compared to deep Re-ID embeddings.
+5.	Incomplete / Next Steps
+- Implement more advanced Re-ID features (deep learning embeddings). - Add motion/temporal smoothing for improved tracking. - Explore SORT/DeepSORT integration for stronger performance.
+6.	Conclusion
+The project successfully demonstrates a baseline Player Re-ID system that detects players and maintains consistent IDs across frames using simple histogram-based matching. While limited in robustness, it serves as a working foundation for further development.
