@@ -4,18 +4,31 @@ This project implements a basic **Player Re-ID system** using YOLO for detection
 
 ---
 
-## 1. Setup Instructions
+## Setup
 
-### Clone & Enter Project
-```bash
-git clone https://github.com/yourusername/player-reid-assignment.git
-cd player-reid-assignment
-Create Virtual Environment (Recommended)
-python -m venv venv
-source venv/bin/activate   # Linux / Mac
-venv\Scripts\activate      # Windows
-Install Dependencies
-pip install -r requirements.txt
+1.  **Clone the repository:**
+    ```bash
+    git clone <your-repo-url>
+    cd liat_ai_assignment
+    ```
+
+2.  **Install dependencies:**
+    ```bash
+    pip install -r requirements.txt
+    ```
+
+3.  **Download the Model:**
+    The YOLO model is required to run the detection. Download it from the link below:
+
+    * [**Download model.pt from Google Drive**](https://drive.google.com/file/d/1-5fOSHOSB9UXyP_enOoZNAMScrePVcMD/view)
+
+    After downloading, place the `model.pt` file inside the `data/` directory. Your project structure should look like this:
+    ```
+    liat_ai_assignment/
+    ├── data/
+    │   └── model.pt  <-- Place the downloaded model here
+    ├── src/
+    └── README.md
 
 ### 2. Running the Code
 python src/main.py

@@ -1,4 +1,9 @@
-venv/ 
-__pycache__/ 
-*.pyc 
-outputs/ 
+# Virtual Environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Large model files
+data/model.pt
